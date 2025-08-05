@@ -1,0 +1,91 @@
+:root {
+  --color-primary-700: #132b3b;
+  --color-primary-600: #19374c;
+  --color-primary-500: #1b3c53;
+  --color-primary-400: #496375;
+  --color-primary-300: #667c8c;
+  --color-primary-200: #96a5b0;
+  --color-primary-100: #b8c3ca;
+  --color-primary-50: #e8ecee;
+
+  --color-cneutral-700: #454342;
+  --color-cneutral-600: #5f5c5c;
+  --color-cneutral-500: #787777;
+  --color-cneutral-400: #929292;
+  --color-cneutral-300: #ababab;
+  --color-cneutral-200: #c5c5c5;
+  --color-cneutral-100: #dbdbdb;
+  --color-cneutral-50: #f8f8f8;
+
+  --color-body-text: #787777;
+
+  --color-success: #20c997;
+  --color-success-50: #eefffa;
+  --color-warning: #f39c12;
+  --color-warning-50: #fdf139;
+  --color-danger: #e74c3c;
+  --color-danger-50: #ffeeec;
+  --color-info: #3498db;
+  --color-info-50: #e4f4ff;
+}
+
+.bg-black {
+    background-color: #0d0d0d;
+}
+
+.bg-white {
+    background-color: #ffffff;
+}
+
+/* === BACKGROUND COLOR UTILITIES === */
+.bg-primary-950 { background-color: var(--color-primary-950); }
+.bg-primary-900 { background-color: var(--color-primary-900); }
+.bg-primary-800 { background-color: var(--color-primary-800); }
+.bg-primary-700 { background-color: var(--color-primary-700); }
+.bg-primary-600 { background-color: var(--color-primary-600); }
+.bg-primary-500 { background-color: var(--color-primary-500); }
+.bg-primary-400 { background-color: var(--color-primary-400); }
+.bg-primary-300 { background-color: var(--color-primary-300); }
+.bg-primary-200 { background-color: var(--color-primary-200); }
+.bg-primary-100 { background-color: var(--color-primary-100); }
+.bg-primary-50  { background-color: var(--color-primary-50); }
+
+.bg-cneutral-950 { background-color: var(--color-cneutral-950); }
+.bg-cneutral-900 { background-color: var(--color-cneutral-900); }
+.bg-cneutral-800 { background-color: var(--color-cneutral-800); }
+.bg-cneutral-700 { background-color: var(--color-cneutral-700); }
+.bg-cneutral-600 { background-color: var(--color-cneutral-600); }
+.bg-cneutral-500 { background-color: var(--color-cneutral-500); }
+.bg-cneutral-400 { background-color: var(--color-cneutral-400); }
+.bg-cneutral-300 { background-color: var(--color-cneutral-300); }
+.bg-cneutral-200 { background-color: var(--color-cneutral-200); }
+.bg-cneutral-100 { background-color: var(--color-cneutral-100); }
+.bg-cneutral-50 { background-color: var(--color-cneutral-50); }
+
+/* === BACKGROUND COLOR UTILITIES === */
+.bg-success       { background-color: var(--color-success); }
+.bg-success-50    { background-color: var(--color-success-50); }
+
+.bg-warning       { background-color: var(--color-warning); }
+.bg-warning-50    { background-color: var(--color-warning-50); }
+
+.bg-danger        { background-color: var(--color-danger); }
+.bg-danger-50     { background-color: var(--color-danger-50); }
+
+/* === TEXT COLOR UTILITIES === */
+.text-primary-500 { color: var(--color-primary-500); }
+.text-cneutral-500 { color: var(--color-cneutral-500); }
+/* === TEXT COLOR UTILITIES === */
+.text-success     { color: var(--color-success); }
+.text-success-50  { color: var(--color-success-50); }
+
+.text-warning     { color: var(--color-warning); }
+.text-warning-50  { color: var(--color-warning-50); }
+
+.text-danger      { color: var(--color-danger); }
+.text-danger-50   { color: var(--color-danger-50); }
+/* ... lanjutkan untuk semua color */
+
+/* === BORDER COLOR UTILITIES === */
+.border-primary-500 { border-color: var(--color-primary-500); }
+.border-cneutral-100 { border-color: var(--color-cneutral-100); }
